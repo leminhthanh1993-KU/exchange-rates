@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T05:19:54.043Z",
+ "generated_at": "2026-11-30T05:44:54.111Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -98,7 +98,7 @@
     "buy": null,
     "sell": 26020
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 30/11/2026 11:39 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 30/11/2026 12:40 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -191,10 +191,10 @@
     "sell": 21.06
    },
    "usd_vnd": {
-    "buy": 25666,
-    "sell": 26046
+    "buy": 25668,
+    "sell": 26048
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 30/11/2026 11:39 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 30/11/2026 12:40 (giờ VN)",
    "old": false,
    "current": true
   },

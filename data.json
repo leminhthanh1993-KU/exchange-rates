@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T02:20:04.291Z",
+ "generated_at": "2026-12-02T02:45:04.326Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -98,7 +98,7 @@
     "buy": null,
     "sell": 26180
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 02/12/2026 08:42 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 02/12/2026 09:43 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -107,14 +107,14 @@
    "name": "Agribank",
    "reference": false,
    "krw_vnd": {
-    "buy": 18.91,
-    "sell": 20.9
+    "buy": 19.01,
+    "sell": 20.99
    },
    "usd_vnd": {
-    "buy": 25830,
-    "sell": 26210
+    "buy": 25920,
+    "sell": 26300
    },
-   "stamp": "Giá ngày 02/12/2026 08:30 (giờ VN)",
+   "stamp": "Giá ngày 02/12/2026 09:30 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -123,14 +123,14 @@
    "name": "PVcomBank",
    "reference": false,
    "krw_vnd": {
-    "buy": 18.80999946594238,
-    "sell": 20.40999984741211
+    "buy": 18.90999984741211,
+    "sell": 20.52000045776367
    },
    "usd_vnd": {
     "buy": null,
     "sell": null
    },
-   "stamp": "Giá ngày 02/12/2026 08:01 (giờ VN)",
+   "stamp": "Giá ngày 02/12/2026 09:36 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -171,14 +171,14 @@
    "name": "Vietcombank",
    "reference": false,
    "krw_vnd": {
-    "buy": 18.84,
-    "sell": 20.44
+    "buy": 18.92,
+    "sell": 20.53
    },
    "usd_vnd": {
-    "buy": 25830,
-    "sell": 26210
+    "buy": 25920,
+    "sell": 26300
    },
-   "stamp": "Giá ngày 02/12/2026 08:06 (giờ VN)",
+   "stamp": "Giá ngày 02/12/2026 09:31 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -187,14 +187,14 @@
    "name": "VietinBank",
    "reference": false,
    "krw_vnd": {
-    "buy": 18.62,
-    "sell": 21.22
+    "buy": 18.69,
+    "sell": 21.29
    },
    "usd_vnd": {
-    "buy": 25835,
-    "sell": 26215
+    "buy": 25927,
+    "sell": 26307
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 02/12/2026 08:42 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 02/12/2026 09:43 (giờ VN)",
    "old": false,
    "current": true
   },

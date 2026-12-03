@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T14:50:48.800Z",
+ "generated_at": "2026-12-03T15:10:48.814Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -17,7 +17,7 @@
    },
    "stamp": "Giá ngày 03/12/2026 14:45 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "mbbank",
@@ -48,7 +48,7 @@
     "sell": 26903.225806451614
    },
    "stamp": "Giá ngày 03/12/2026 18:49 (giờ HQ)",
-   "old": false,
+   "old": true,
    "current": false
   },
   {
@@ -64,8 +64,8 @@
     "sell": null
    },
    "stamp": "Nguồn không ghi ngày giờ · lấy 03/12/2026 23:31 (giờ HQ)",
-   "old": false,
-   "current": true,
+   "old": true,
+   "current": false,
    "fee_krw": 5000,
    "sample_krw": 1000000,
    "sample_vnd": 19757537
@@ -83,8 +83,8 @@
     "sell": 26295
    },
    "stamp": "Giá ngày 03/12/2026 23:32 (giờ HQ)",
-   "old": false,
-   "current": true
+   "old": true,
+   "current": false
   },
   {
    "id": "acb",
@@ -100,7 +100,7 @@
    },
    "stamp": "Nguồn không ghi ngày giờ · lấy 03/12/2026 21:32 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "agribank",
@@ -116,7 +116,7 @@
    },
    "stamp": "Giá ngày 03/12/2026 09:15 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "pvcombank",
@@ -132,7 +132,7 @@
    },
    "stamp": "Giá ngày 03/12/2026 09:45 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "shinhan_vn",
@@ -164,7 +164,7 @@
    },
    "stamp": "Giá ngày 03/12/2026 18:00 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "vietcombank",
@@ -180,7 +180,7 @@
    },
    "stamp": "Giá ngày 03/12/2026 17:11 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "vietinbank",
@@ -196,7 +196,7 @@
    },
    "stamp": "Nguồn không ghi ngày giờ · lấy 03/12/2026 21:32 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "woori",
@@ -211,8 +211,8 @@
     "sell": 26662.674650698606
    },
    "stamp": "Giá ngày 03/12/2026 23:05 (giờ HQ)",
-   "old": false,
-   "current": true
+   "old": true,
+   "current": false
   }
  ],
  "compare_1m_krw": [

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T05:09:42.613Z",
+ "generated_at": "2026-12-04T05:34:42.659Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -44,10 +44,10 @@
     "sell": 20.08032128514056
    },
    "usd_vnd": {
-    "buy": 25596.078431372553,
-    "sell": 26718.875502008028
+    "buy": 25621.568627450983,
+    "sell": 26744.979919678713
    },
-   "stamp": "Giá ngày 04/12/2026 14:03 (giờ HQ)",
+   "stamp": "Giá ngày 04/12/2026 14:34 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -56,33 +56,33 @@
    "name": "Hanpass",
    "reference": true,
    "krw_vnd": {
-    "buy": 19.7984397,
+    "buy": 19.78041,
     "sell": null
    },
    "usd_vnd": {
     "buy": null,
     "sell": null
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 14:02 (giờ HQ)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 14:33 (giờ HQ)",
    "old": false,
    "current": true,
    "fee_krw": 5000,
    "sample_krw": 1000000,
-   "sample_vnd": 19798439
+   "sample_vnd": 19780410
   },
   {
    "id": "wise",
    "name": "Wise",
    "reference": true,
    "krw_vnd": {
-    "buy": 19.8406,
-    "sell": 19.8406
+    "buy": 19.8256,
+    "sell": 19.8256
    },
    "usd_vnd": {
     "buy": 26145,
     "sell": 26145
    },
-   "stamp": "Giá ngày 04/12/2026 14:03 (giờ HQ)",
+   "stamp": "Giá ngày 04/12/2026 14:34 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -98,7 +98,7 @@
     "buy": null,
     "sell": 26450
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 11:28 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 12:29 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -187,14 +187,14 @@
    "name": "VietinBank",
    "reference": false,
    "krw_vnd": {
-    "buy": 18.88,
-    "sell": 21.48
+    "buy": 18.84,
+    "sell": 21.44
    },
    "usd_vnd": {
-    "buy": 25973,
-    "sell": 26353
+    "buy": 25963,
+    "sell": 26343
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 11:28 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 12:29 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -207,10 +207,10 @@
     "sell": 20.161290322580644
    },
    "usd_vnd": {
-    "buy": 25794.466403162056,
-    "sell": 26826.612903225803
+    "buy": 25816.205533596836,
+    "sell": 26848.790322580644
    },
-   "stamp": "Giá ngày 04/12/2026 14:03 (giờ HQ)",
+   "stamp": "Giá ngày 04/12/2026 14:33 (giờ HQ)",
    "old": false,
    "current": true
   }
@@ -229,10 +229,10 @@
   {
    "id": "hanpass",
    "label": "Hanpass → TK ngân hàng VN",
-   "receive": 19798440,
+   "receive": 19780410,
    "total_krw": 1005000,
-   "effective": 19.699940298507464,
-   "loss_vnd": 13690,
+   "effective": 19.682,
+   "loss_vnd": 31720,
    "benchmark": false,
    "detail": "Giá mẫu 1.000.000₩, có thể lệch theo số tiền · phí 5.000₩ cộng thêm · ~15 phút"
   },
@@ -249,29 +249,29 @@
   {
    "id": "woori_usd_bidv",
    "label": "Woori Bank chuyển USD → BIDV đổi",
-   "receive": 19513753,
+   "receive": 19497635,
    "total_krw": 1002500,
-   "effective": 19.465090274314214,
-   "loss_vnd": 249093,
+   "effective": 19.44901246882793,
+   "loss_vnd": 265211,
    "benchmark": false,
-   "detail": "1.330,6₩/USD → 751.54 USD × BIDV 25.965 · phí 2.500₩ (giả định)"
+   "detail": "1.331,7₩/USD → 750.92 USD × BIDV 25.965 · phí 2.500₩ (giả định)"
   },
   {
    "id": "shinhan_usd_bidv",
    "label": "Shinhan Hàn Quốc chuyển USD → BIDV đổi",
-   "receive": 19513753,
+   "receive": 19494707,
    "total_krw": 1005000,
-   "effective": 19.416669651741294,
-   "loss_vnd": 298377,
+   "effective": 19.3977184079602,
+   "loss_vnd": 317423,
    "benchmark": false,
-   "detail": "1.330,6₩/USD → 751.54 USD × BIDV 25.965 · phí 5.000₩ (giả định)"
+   "detail": "1.331,9₩/USD → 750.81 USD × BIDV 25.965 · phí 5.000₩ (giả định)"
   },
   {
    "id": "wise",
    "label": "Tỷ giá thị trường (Wise, chỉ tham chiếu)",
-   "receive": 19840600,
+   "receive": 19825600,
    "total_krw": 1000000,
-   "effective": 19.8406,
+   "effective": 19.8256,
    "benchmark": true,
    "detail": "Không phải giá chuyển thực tế, chưa gồm phí"
   }

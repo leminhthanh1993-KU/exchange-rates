@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T07:14:42.850Z",
+ "generated_at": "2026-12-04T07:34:42.867Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -98,7 +98,7 @@
     "buy": null,
     "sell": 26450
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 13:30 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 14:31 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -123,14 +123,14 @@
    "name": "PVcomBank",
    "reference": false,
    "krw_vnd": {
-    "buy": 18.97999954223633,
-    "sell": 21.01000022888184
+    "buy": 18.90999984741211,
+    "sell": 20.93000030517578
    },
    "usd_vnd": {
     "buy": null,
     "sell": null
    },
-   "stamp": "Giá ngày 04/12/2026 11:00 (giờ VN)",
+   "stamp": "Giá ngày 04/12/2026 14:28 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -187,14 +187,14 @@
    "name": "VietinBank",
    "reference": false,
    "krw_vnd": {
-    "buy": 18.77,
-    "sell": 21.37
+    "buy": 18.74,
+    "sell": 21.34
    },
    "usd_vnd": {
-    "buy": 25966,
-    "sell": 26346
+    "buy": 25968,
+    "sell": 26348
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 13:30 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 14:31 (giờ VN)",
    "old": false,
    "current": true
   },

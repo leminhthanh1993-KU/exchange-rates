@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T06:09:42.726Z",
+ "generated_at": "2026-12-04T06:34:42.770Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -98,7 +98,7 @@
     "buy": null,
     "sell": 26450
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 12:29 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 13:30 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -187,14 +187,14 @@
    "name": "VietinBank",
    "reference": false,
    "krw_vnd": {
-    "buy": 18.84,
-    "sell": 21.44
+    "buy": 18.77,
+    "sell": 21.37
    },
    "usd_vnd": {
-    "buy": 25963,
-    "sell": 26343
+    "buy": 25966,
+    "sell": 26346
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 12:29 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 04/12/2026 13:30 (giờ VN)",
    "old": false,
    "current": true
   },

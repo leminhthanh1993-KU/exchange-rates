@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T15:21:04.272Z",
+ "generated_at": "2026-12-05T23:08:34.474Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -52,25 +52,6 @@
    "current": false
   },
   {
-   "id": "hanpass",
-   "name": "Hanpass",
-   "reference": true,
-   "krw_vnd": {
-    "buy": 19.80308971,
-    "sell": null
-   },
-   "usd_vnd": {
-    "buy": null,
-    "sell": null
-   },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 06/12/2026 00:02 (giờ HQ)",
-   "old": false,
-   "current": true,
-   "fee_krw": 5000,
-   "sample_krw": 1000000,
-   "sample_vnd": 19803089
-  },
-  {
    "id": "wise",
    "name": "Wise",
    "reference": true,
@@ -99,7 +80,7 @@
     "sell": 26270
    },
    "stamp": "Nguồn không ghi ngày giờ · lấy 05/12/2026 22:15 (giờ VN)",
-   "old": false,
+   "old": true,
    "current": true
   },
   {
@@ -131,7 +112,7 @@
     "sell": null
    },
    "stamp": "Giá ngày 05/12/2026 08:01 (giờ VN)",
-   "old": false,
+   "old": true,
    "current": true
   },
   {
@@ -163,7 +144,7 @@
     "sell": 26280
    },
    "stamp": "Giá ngày 05/12/2026 12:00 (giờ VN)",
-   "old": false,
+   "old": true,
    "current": false
   },
   {
@@ -195,7 +176,7 @@
     "sell": 26270
    },
    "stamp": "Nguồn không ghi ngày giờ · lấy 05/12/2026 22:14 (giờ VN)",
-   "old": false,
+   "old": true,
    "current": true
   },
   {
@@ -225,16 +206,6 @@
    "loss_vnd": 0,
    "benchmark": false,
    "detail": "Woori Bank bán VND 5,03₩/100đ · phí 2.500₩ (giả định) · 1–3 ngày"
-  },
-  {
-   "id": "hanpass",
-   "label": "Hanpass → TK ngân hàng VN",
-   "receive": 19803090,
-   "total_krw": 1005000,
-   "effective": 19.704567164179103,
-   "loss_vnd": 127204,
-   "benchmark": false,
-   "detail": "Giá mẫu 1.000.000₩, có thể lệch theo số tiền · phí 5.000₩ cộng thêm · ~15 phút"
   },
   {
    "id": "shinhan_vnd",

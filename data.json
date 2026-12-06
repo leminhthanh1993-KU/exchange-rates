@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T03:52:34.879Z",
+ "generated_at": "2026-12-06T04:22:34.935Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -56,19 +56,19 @@
    "name": "Hanpass",
    "reference": true,
    "krw_vnd": {
-    "buy": 19.82475354,
+    "buy": 19.80700486,
     "sell": null
    },
    "usd_vnd": {
     "buy": null,
     "sell": null
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 06/12/2026 12:47 (giờ HQ)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 06/12/2026 13:17 (giờ HQ)",
    "old": false,
    "current": true,
    "fee_krw": 5000,
    "sample_krw": 1000000,
-   "sample_vnd": 19824753
+   "sample_vnd": 19807004
   },
   {
    "id": "wise",
@@ -82,7 +82,7 @@
     "buy": 26066.5,
     "sell": 26066.5
    },
-   "stamp": "Giá ngày 06/12/2026 12:48 (giờ HQ)",
+   "stamp": "Giá ngày 06/12/2026 13:19 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -229,10 +229,10 @@
   {
    "id": "hanpass",
    "label": "Hanpass → TK ngân hàng VN",
-   "receive": 19824754,
+   "receive": 19807005,
    "total_krw": 1005000,
-   "effective": 19.726123383084577,
-   "loss_vnd": 105540,
+   "effective": 19.708462686567163,
+   "loss_vnd": 123289,
    "benchmark": false,
    "detail": "Giá mẫu 1.000.000₩, có thể lệch theo số tiền · phí 5.000₩ cộng thêm · ~15 phút"
   },

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T05:57:32.985Z",
+ "generated_at": "2026-12-07T06:27:33.021Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -100,7 +100,7 @@
    },
    "stamp": "Nguồn không ghi ngày giờ · lấy 07/12/2026 12:24 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "agribank",
@@ -116,7 +116,7 @@
    },
    "stamp": "Giá ngày 07/12/2026 09:15 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "pvcombank",
@@ -132,7 +132,7 @@
    },
    "stamp": "Giá ngày 07/12/2026 09:28 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "shinhan_vn",
@@ -180,7 +180,7 @@
    },
    "stamp": "Giá ngày 07/12/2026 09:56 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "vietinbank",
@@ -196,7 +196,7 @@
    },
    "stamp": "Nguồn không ghi ngày giờ · lấy 07/12/2026 12:24 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "woori",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T10:34:33.308Z",
+ "generated_at": "2026-12-08T10:53:33.298Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -44,10 +44,10 @@
     "sell": 19.960079840319363
    },
    "usd_vnd": {
-    "buy": 25508.77192982456,
-    "sell": 26622.754491017964
+    "buy": 25495.126705653023,
+    "sell": 26608.782435129742
    },
-   "stamp": "Giá ngày 08/12/2026 17:55 (giờ HQ)",
+   "stamp": "Giá ngày 08/12/2026 19:34 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -56,33 +56,33 @@
    "name": "Hanpass",
    "reference": true,
    "krw_vnd": {
-    "buy": 19.75653883,
+    "buy": 19.73213242,
     "sell": null
    },
    "usd_vnd": {
     "buy": null,
     "sell": null
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 08/12/2026 17:55 (giờ HQ)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 08/12/2026 19:34 (giờ HQ)",
    "old": false,
-   "current": false,
+   "current": true,
    "fee_krw": 5000,
    "sample_krw": 1000000,
-   "sample_vnd": 19756538
+   "sample_vnd": 19732132
   },
   {
    "id": "wise",
    "name": "Wise",
    "reference": true,
    "krw_vnd": {
-    "buy": 19.6965,
-    "sell": 19.6965
+    "buy": 19.7032,
+    "sell": 19.7032
    },
    "usd_vnd": {
-    "buy": 26023,
-    "sell": 26023
+    "buy": 26027,
+    "sell": 26027
    },
-   "stamp": "Giá ngày 08/12/2026 17:56 (giờ HQ)",
+   "stamp": "Giá ngày 08/12/2026 19:35 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -98,7 +98,7 @@
     "buy": null,
     "sell": 26240
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 08/12/2026 15:51 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 08/12/2026 17:34 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -159,10 +159,10 @@
     "sell": 20.7
    },
    "usd_vnd": {
-    "buy": 25840,
-    "sell": 26210
+    "buy": 25830,
+    "sell": 26200
    },
-   "stamp": "Giá ngày 08/12/2026 15:43 (giờ VN)",
+   "stamp": "Giá ngày 08/12/2026 16:43 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -187,14 +187,14 @@
    "name": "VietinBank",
    "reference": false,
    "krw_vnd": {
-    "buy": 18.7,
-    "sell": 21.3
+    "buy": 17.49,
+    "sell": 21.49
    },
    "usd_vnd": {
-    "buy": 25839,
-    "sell": 26219
+    "buy": 25650,
+    "sell": 26190
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 08/12/2026 15:51 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 08/12/2026 17:34 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -207,10 +207,10 @@
     "sell": 20.04008016032064
    },
    "usd_vnd": {
-    "buy": 25703.339882121803,
-    "sell": 26731.462925851705
+    "buy": 25711.198428290765,
+    "sell": 26739.47895791583
    },
-   "stamp": "Giá ngày 08/12/2026 17:49 (giờ HQ)",
+   "stamp": "Giá ngày 08/12/2026 19:29 (giờ HQ)",
    "old": false,
    "current": true
   }
@@ -219,9 +219,9 @@
   {
    "id": "hanpass",
    "label": "Hanpass → TK ngân hàng VN",
-   "receive": 19756539,
+   "receive": 19732132,
    "total_krw": 1005000,
-   "effective": 19.65824776119403,
+   "effective": 19.633962189054728,
    "loss_vnd": 0,
    "benchmark": false,
    "detail": "Giá mẫu 1.000.000₩, có thể lệch theo số tiền · phí 5.000₩ cộng thêm · ~15 phút"
@@ -232,7 +232,7 @@
    "receive": 19646365,
    "total_krw": 1002500,
    "effective": 19.59737157107232,
-   "loss_vnd": 61028,
+   "loss_vnd": 36682,
    "benchmark": false,
    "detail": "Woori Bank bán VND 5,09₩/100đ · phí 2.500₩ (giả định) · 1–3 ngày"
   },
@@ -242,36 +242,36 @@
    "receive": 19493177,
    "total_krw": 1005000,
    "effective": 19.396196019900497,
-   "loss_vnd": 263362,
+   "loss_vnd": 238955,
    "benchmark": false,
    "detail": "Shinhan Hàn Quốc bán VND 5,13₩/100đ · phí 5.000₩ (giả định) · 1–3 ngày"
   },
   {
    "id": "woori_usd_bidv",
    "label": "Woori Bank chuyển USD → BIDV đổi",
-   "receive": 19361271,
+   "receive": 19355467,
    "total_krw": 1002500,
-   "effective": 19.312988528678304,
-   "loss_vnd": 346122,
+   "effective": 19.307199002493764,
+   "loss_vnd": 327580,
    "benchmark": false,
-   "detail": "1.333,9₩/USD → 749.68 USD × BIDV 25.826 · phí 2.500₩ (giả định)"
+   "detail": "1.334,3₩/USD → 749.46 USD × BIDV 25.826 · phí 2.500₩ (giả định)"
   },
   {
    "id": "shinhan_usd_bidv",
    "label": "Shinhan Hàn Quốc chuyển USD → BIDV đổi",
-   "receive": 19362723,
+   "receive": 19372890,
    "total_krw": 1005000,
-   "effective": 19.26639104477612,
-   "loss_vnd": 393816,
+   "effective": 19.276507462686567,
+   "loss_vnd": 359242,
    "benchmark": false,
-   "detail": "1.333,8₩/USD → 749.74 USD × BIDV 25.826 · phí 5.000₩ (giả định)"
+   "detail": "1.333,1₩/USD → 750.13 USD × BIDV 25.826 · phí 5.000₩ (giả định)"
   },
   {
    "id": "wise",
    "label": "Tỷ giá thị trường (Wise, chỉ tham chiếu)",
-   "receive": 19696500,
+   "receive": 19703200,
    "total_krw": 1000000,
-   "effective": 19.6965,
+   "effective": 19.7032,
    "benchmark": true,
    "detail": "Không phải giá chuyển thực tế, chưa gồm phí"
   }

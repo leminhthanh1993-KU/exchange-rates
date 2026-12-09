@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T11:53:49.736Z",
+ "generated_at": "2026-12-09T12:13:49.757Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -40,14 +40,14 @@
    "name": "Shinhan Hàn Quốc",
    "reference": false,
    "krw_vnd": {
-    "buy": 19.45525291828794,
-    "sell": 19.920318725099605
+    "buy": 19.41747572815534,
+    "sell": 19.880715705765407
    },
    "usd_vnd": {
-    "buy": 25457.198443579768,
-    "sell": 26567.729083665345
+    "buy": 25415.533980582524,
+    "sell": 26522.862823061627
    },
-   "stamp": "Giá ngày 09/12/2026 20:11 (giờ HQ)",
+   "stamp": "Giá ngày 09/12/2026 21:12 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -56,19 +56,19 @@
    "name": "Hanpass",
    "reference": true,
    "krw_vnd": {
-    "buy": 19.6999595,
+    "buy": 19.700479,
     "sell": null
    },
    "usd_vnd": {
     "buy": null,
     "sell": null
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 09/12/2026 20:40 (giờ HQ)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 09/12/2026 21:10 (giờ HQ)",
    "old": false,
    "current": true,
    "fee_krw": 5000,
    "sample_krw": 1000000,
-   "sample_vnd": 19699959
+   "sample_vnd": 19700479
   },
   {
    "id": "wise",
@@ -203,14 +203,14 @@
    "name": "Woori Bank",
    "reference": false,
    "krw_vnd": {
-    "buy": 19.49317738791423,
-    "sell": 19.880715705765407
+    "buy": 19.41747572815534,
+    "sell": 19.801980198019802
    },
    "usd_vnd": {
-    "buy": 25500.974658869396,
-    "sell": 26516.8986083499
+    "buy": 25411.65048543689,
+    "sell": 26421.78217821782
    },
-   "stamp": "Giá ngày 09/12/2026 18:28 (giờ HQ)",
+   "stamp": "Giá ngày 09/12/2026 20:34 (giờ HQ)",
    "old": false,
    "current": true
   }
@@ -219,9 +219,9 @@
   {
    "id": "hanpass",
    "label": "Hanpass → TK ngân hàng VN",
-   "receive": 19699960,
+   "receive": 19700479,
    "total_krw": 1005000,
-   "effective": 19.601950248756218,
+   "effective": 19.60246666666667,
    "loss_vnd": 0,
    "benchmark": false,
    "detail": "Giá mẫu 1.000.000₩, có thể lệch theo số tiền · phí 5.000₩ cộng thêm · ~15 phút"
@@ -229,42 +229,42 @@
   {
    "id": "woori_vnd",
    "label": "Woori Bank chuyển VND → TK VN",
-   "receive": 19493177,
+   "receive": 19417476,
    "total_krw": 1002500,
-   "effective": 19.444565586034912,
-   "loss_vnd": 157778,
+   "effective": 19.36905336658354,
+   "loss_vnd": 233997,
    "benchmark": false,
-   "detail": "Woori Bank bán VND 5,13₩/100đ · phí 2.500₩ (giả định) · 1–3 ngày"
+   "detail": "Woori Bank bán VND 5,15₩/100đ · phí 2.500₩ (giả định) · 1–3 ngày"
   },
   {
    "id": "shinhan_vnd",
    "label": "Shinhan Hàn Quốc chuyển VND → TK VN",
-   "receive": 19455253,
+   "receive": 19417476,
    "total_krw": 1005000,
-   "effective": 19.35846069651741,
-   "loss_vnd": 244707,
+   "effective": 19.320871641791044,
+   "loss_vnd": 283003,
    "benchmark": false,
-   "detail": "Shinhan Hàn Quốc bán VND 5,14₩/100đ · phí 5.000₩ (giả định) · 1–3 ngày"
+   "detail": "Shinhan Hàn Quốc bán VND 5,15₩/100đ · phí 5.000₩ (giả định) · 1–3 ngày"
   },
   {
    "id": "woori_usd_bidv",
    "label": "Woori Bank chuyển USD → BIDV đổi",
-   "receive": 19337982,
+   "receive": 19330735,
    "total_krw": 1002500,
-   "effective": 19.289757605985038,
-   "loss_vnd": 312973,
+   "effective": 19.28252867830424,
+   "loss_vnd": 320738,
    "benchmark": false,
-   "detail": "1.333,8₩/USD → 749.74 USD × BIDV 25.793 · phí 2.500₩ (giả định)"
+   "detail": "1.334,3₩/USD → 749.46 USD × BIDV 25.793 · phí 2.500₩ (giả định)"
   },
   {
    "id": "shinhan_usd_bidv",
    "label": "Shinhan Hàn Quốc chuyển USD → BIDV đổi",
-   "receive": 19339432,
+   "receive": 19333633,
    "total_krw": 1005000,
-   "effective": 19.24321592039801,
-   "loss_vnd": 360528,
+   "effective": 19.23744577114428,
+   "loss_vnd": 366846,
    "benchmark": false,
-   "detail": "1.333,7₩/USD → 749.79 USD × BIDV 25.793 · phí 5.000₩ (giả định)"
+   "detail": "1.334,1₩/USD → 749.57 USD × BIDV 25.793 · phí 5.000₩ (giả định)"
   },
   {
    "id": "wise",

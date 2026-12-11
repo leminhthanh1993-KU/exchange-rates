@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T17:20:19.617Z",
+ "generated_at": "2026-12-11T17:40:19.643Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -92,15 +92,15 @@
    "reference": false,
    "krw_vnd": {
     "buy": null,
-    "sell": 20.24
+    "sell": 20.04
    },
    "usd_vnd": {
     "buy": null,
-    "sell": 26180
+    "sell": 26220
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 11/12/2026 21:35 (giờ VN)",
-   "old": true,
-   "current": false
+   "stamp": "Nguồn không ghi ngày giờ · lấy 12/12/2026 00:36 (giờ VN)",
+   "old": false,
+   "current": true
   },
   {
    "id": "agribank",
@@ -116,7 +116,7 @@
    },
    "stamp": "Giá ngày 11/12/2026 13:00 (giờ VN)",
    "old": true,
-   "current": false
+   "current": true
   },
   {
    "id": "pvcombank",
@@ -130,9 +130,9 @@
     "buy": null,
     "sell": null
    },
-   "stamp": "Giá ngày 11/12/2026 16:49 (giờ VN)",
-   "old": true,
-   "current": false
+   "stamp": "Giá ngày 12/12/2026 08:01 (giờ VN)",
+   "old": false,
+   "current": true
   },
   {
    "id": "shinhan_vn",
@@ -178,25 +178,25 @@
     "buy": 25870,
     "sell": 26250
    },
-   "stamp": "Giá ngày 11/12/2026 15:50 (giờ VN)",
+   "stamp": "Giá ngày 11/12/2026 23:00 (giờ VN)",
    "old": true,
-   "current": false
+   "current": true
   },
   {
    "id": "vietinbank",
    "name": "VietinBank",
    "reference": false,
    "krw_vnd": {
-    "buy": 17.44,
-    "sell": 21.44
+    "buy": 17.45,
+    "sell": 21.45
    },
    "usd_vnd": {
     "buy": 25685,
     "sell": 26225
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 11/12/2026 21:35 (giờ VN)",
-   "old": true,
-   "current": false
+   "stamp": "Nguồn không ghi ngày giờ · lấy 12/12/2026 00:35 (giờ VN)",
+   "old": false,
+   "current": true
   },
   {
    "id": "woori",

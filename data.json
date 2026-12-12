@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T06:48:26.268Z",
+ "generated_at": "2026-12-12T07:08:26.307Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -63,7 +63,7 @@
     "buy": null,
     "sell": null
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 12/12/2026 15:35 (giờ HQ)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 12/12/2026 16:05 (giờ HQ)",
    "old": false,
    "current": true,
    "fee_krw": 5000,
@@ -98,7 +98,7 @@
     "buy": null,
     "sell": 26220
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 12/12/2026 11:04 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 12/12/2026 14:05 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -132,7 +132,7 @@
    },
    "stamp": "Giá ngày 12/12/2026 08:01 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "shinhan_vn",
@@ -194,7 +194,7 @@
     "buy": 25685,
     "sell": 26225
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 12/12/2026 11:04 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 12/12/2026 14:05 (giờ VN)",
    "old": false,
    "current": true
   },

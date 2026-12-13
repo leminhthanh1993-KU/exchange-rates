@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T05:42:56.726Z",
+ "generated_at": "2026-12-13T06:12:56.768Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -63,7 +63,7 @@
     "buy": null,
     "sell": null
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 13/12/2026 14:39 (giờ HQ)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 13/12/2026 15:09 (giờ HQ)",
    "old": false,
    "current": true,
    "fee_krw": 5000,

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T16:34:56.965Z",
+ "generated_at": "2026-12-15T17:04:57.017Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -16,7 +16,7 @@
     "sell": 26235
    },
    "stamp": "Giá ngày 15/12/2026 15:25 (giờ VN)",
-   "old": false,
+   "old": true,
    "current": true
   },
   {
@@ -99,7 +99,7 @@
     "sell": 26170
    },
    "stamp": "Nguồn không ghi ngày giờ · lấy 15/12/2026 22:31 (giờ VN)",
-   "old": false,
+   "old": true,
    "current": true
   },
   {
@@ -115,7 +115,7 @@
     "sell": 26180
    },
    "stamp": "Giá ngày 15/12/2026 08:30 (giờ VN)",
-   "old": false,
+   "old": true,
    "current": true
   },
   {
@@ -131,7 +131,7 @@
     "sell": null
    },
    "stamp": "Giá ngày 15/12/2026 16:28 (giờ VN)",
-   "old": false,
+   "old": true,
    "current": true
   },
   {
@@ -163,7 +163,7 @@
     "sell": 26230
    },
    "stamp": "Giá ngày 15/12/2026 18:00 (giờ VN)",
-   "old": false,
+   "old": true,
    "current": false
   },
   {
@@ -179,7 +179,7 @@
     "sell": 26240
    },
    "stamp": "Giá ngày 15/12/2026 16:16 (giờ VN)",
-   "old": false,
+   "old": true,
    "current": false
   },
   {
@@ -195,7 +195,7 @@
     "sell": 26210
    },
    "stamp": "Nguồn không ghi ngày giờ · lấy 15/12/2026 22:31 (giờ VN)",
-   "old": false,
+   "old": true,
    "current": true
   },
   {

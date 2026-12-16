@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T03:40:06.091Z",
+ "generated_at": "2026-12-16T04:00:06.123Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -8,14 +8,14 @@
    "name": "BIDV",
    "reference": false,
    "krw_vnd": {
-    "buy": 18.48,
-    "sell": 20.82
+    "buy": 18.52,
+    "sell": 20.86
    },
    "usd_vnd": {
     "buy": 25865,
     "sell": 26245
    },
-   "stamp": "Giá ngày 16/12/2026 09:03 (giờ VN)",
+   "stamp": "Giá ngày 16/12/2026 10:45 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -140,13 +140,13 @@
    "reference": true,
    "krw_vnd": {
     "buy": null,
-    "sell": 19.88
+    "sell": 19.91
    },
    "usd_vnd": {
     "buy": null,
     "sell": 26235
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 16/12/2026 09:59 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 16/12/2026 10:59 (giờ VN)",
    "old": false,
    "current": true
   },

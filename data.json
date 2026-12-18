@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T10:52:51.195Z",
+ "generated_at": "2026-12-18T11:12:51.231Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -75,14 +75,14 @@
    "name": "Wise",
    "reference": true,
    "krw_vnd": {
-    "buy": 19.3109,
-    "sell": 19.3109
+    "buy": 19.313,
+    "sell": 19.313
    },
    "usd_vnd": {
     "buy": 26047.5,
     "sell": 26047.5
    },
-   "stamp": "Giá ngày 18/12/2026 19:28 (giờ HQ)",
+   "stamp": "Giá ngày 18/12/2026 19:59 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -269,9 +269,9 @@
   {
    "id": "wise",
    "label": "Tỷ giá thị trường (Wise, chỉ tham chiếu)",
-   "receive": 19310900,
+   "receive": 19313000,
    "total_krw": 1000000,
-   "effective": 19.3109,
+   "effective": 19.313,
    "benchmark": true,
    "detail": "Không phải giá chuyển thực tế, chưa gồm phí"
   }

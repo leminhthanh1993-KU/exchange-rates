@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T09:52:51.101Z",
+ "generated_at": "2026-12-18T10:12:51.134Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -44,10 +44,10 @@
     "sell": 19.569471624266143
    },
    "usd_vnd": {
-    "buy": 25523.900573613766,
-    "sell": 26628.18003913894
+    "buy": 25520.07648183556,
+    "sell": 26624.266144814086
    },
-   "stamp": "Giá ngày 18/12/2026 18:26 (giờ HQ)",
+   "stamp": "Giá ngày 18/12/2026 18:57 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -75,14 +75,14 @@
    "name": "Wise",
    "reference": true,
    "krw_vnd": {
-    "buy": 19.331,
-    "sell": 19.331
+    "buy": 19.3295,
+    "sell": 19.3295
    },
    "usd_vnd": {
-    "buy": 26063,
-    "sell": 26063
+    "buy": 26047.5,
+    "sell": 26047.5
    },
-   "stamp": "Giá ngày 18/12/2026 18:26 (giờ HQ)",
+   "stamp": "Giá ngày 18/12/2026 18:57 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -210,7 +210,7 @@
     "buy": 25703.27552986512,
     "sell": 26719.056974459723
    },
-   "stamp": "Giá ngày 18/12/2026 18:13 (giờ HQ)",
+   "stamp": "Giá ngày 18/12/2026 18:45 (giờ HQ)",
    "old": false,
    "current": true
   }
@@ -259,19 +259,19 @@
   {
    "id": "shinhan_usd_bidv",
    "label": "Shinhan Hàn Quốc chuyển USD → BIDV đổi",
-   "receive": 19012273,
+   "receive": 19015068,
    "total_krw": 1005000,
-   "effective": 18.91768457711443,
-   "loss_vnd": 303599,
+   "effective": 18.92046567164179,
+   "loss_vnd": 300804,
    "benchmark": false,
-   "detail": "1.360,7₩/USD → 734.92 USD × BIDV 25.870 · phí 5.000₩ (giả định)"
+   "detail": "1.360,5₩/USD → 735.02 USD × BIDV 25.870 · phí 5.000₩ (giả định)"
   },
   {
    "id": "wise",
    "label": "Tỷ giá thị trường (Wise, chỉ tham chiếu)",
-   "receive": 19331000,
+   "receive": 19329500,
    "total_krw": 1000000,
-   "effective": 19.331,
+   "effective": 19.3295,
    "benchmark": true,
    "detail": "Không phải giá chuyển thực tế, chưa gồm phí"
   }

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T15:00:15.249Z",
+ "generated_at": "2026-12-19T15:25:15.285Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -63,9 +63,9 @@
     "buy": null,
     "sell": null
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 19/12/2026 23:21 (giờ HQ)",
-   "old": true,
-   "current": false,
+   "stamp": "Nguồn không ghi ngày giờ · lấy 20/12/2026 00:21 (giờ HQ)",
+   "old": false,
+   "current": true,
    "fee_krw": 5000,
    "sample_krw": 1000000,
    "sample_vnd": 19383209
@@ -82,9 +82,9 @@
     "buy": 26047.5,
     "sell": 26047.5
    },
-   "stamp": "Giá ngày 19/12/2026 23:22 (giờ HQ)",
-   "old": true,
-   "current": false
+   "stamp": "Giá ngày 20/12/2026 00:23 (giờ HQ)",
+   "old": false,
+   "current": true
   },
   {
    "id": "acb",

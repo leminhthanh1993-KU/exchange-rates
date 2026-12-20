@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T14:34:24.872Z",
+ "generated_at": "2026-12-20T15:04:24.942Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -63,7 +63,7 @@
     "buy": null,
     "sell": null
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 20/12/2026 23:01 (giờ HQ)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 21/12/2026 00:01 (giờ HQ)",
    "old": false,
    "current": true,
    "fee_krw": 5000,
@@ -83,8 +83,8 @@
     "sell": 26047.5
    },
    "stamp": "Giá ngày 20/12/2026 23:12 (giờ HQ)",
-   "old": false,
-   "current": true
+   "old": true,
+   "current": false
   },
   {
    "id": "acb",
@@ -100,7 +100,7 @@
    },
    "stamp": "Nguồn không ghi ngày giờ · lấy 20/12/2026 21:32 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "agribank",
@@ -116,7 +116,7 @@
    },
    "stamp": "Giá ngày 18/12/2026 10:30 (giờ VN)",
    "old": true,
-   "current": true
+   "current": false
   },
   {
    "id": "pvcombank",
@@ -132,7 +132,7 @@
    },
    "stamp": "Giá ngày 20/12/2026 08:01 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "shinhan_vn",
@@ -180,7 +180,7 @@
    },
    "stamp": "Giá ngày 19/12/2026 23:00 (giờ VN)",
    "old": true,
-   "current": true
+   "current": false
   },
   {
    "id": "vietinbank",
@@ -196,7 +196,7 @@
    },
    "stamp": "Nguồn không ghi ngày giờ · lấy 20/12/2026 21:32 (giờ VN)",
    "old": false,
-   "current": true
+   "current": false
   },
   {
    "id": "woori",

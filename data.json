@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T07:46:21.771Z",
+ "generated_at": "2026-12-21T08:06:21.805Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -40,14 +40,14 @@
    "name": "Shinhan Hàn Quốc",
    "reference": false,
    "krw_vnd": {
-    "buy": 19.37984496124031,
-    "sell": 19.841269841269842
+    "buy": 19.342359767891683,
+    "sell": 19.801980198019802
    },
    "usd_vnd": {
-    "buy": 25598.837209302324,
-    "sell": 26716.26984126984
+    "buy": 25564.796905222436,
+    "sell": 26679.20792079208
    },
-   "stamp": "Giá ngày 21/12/2026 16:16 (giờ HQ)",
+   "stamp": "Giá ngày 21/12/2026 16:47 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -207,10 +207,10 @@
     "sell": 19.569471624266143
    },
    "usd_vnd": {
-    "buy": 25355.086372360845,
-    "sell": 26356.16438356164
+    "buy": 25366.60268714011,
+    "sell": 26367.9060665362
    },
-   "stamp": "Giá ngày 21/12/2026 16:15 (giờ HQ)",
+   "stamp": "Giá ngày 21/12/2026 16:46 (giờ HQ)",
    "old": false,
    "current": true
   }
@@ -229,32 +229,22 @@
   {
    "id": "shinhan_vnd",
    "label": "Shinhan Hàn Quốc chuyển VND → TK VN",
-   "receive": 19379845,
+   "receive": 19342360,
    "total_krw": 1005000,
-   "effective": 19.283427860696516,
-   "loss_vnd": 79605,
+   "effective": 19.24612935323383,
+   "loss_vnd": 117090,
    "benchmark": false,
-   "detail": "Shinhan Hàn Quốc bán VND 5,16₩/100đ · phí 5.000₩ (giả định) · 1–3 ngày"
+   "detail": "Shinhan Hàn Quốc bán VND 5,17₩/100đ · phí 5.000₩ (giả định) · 1–3 ngày"
   },
   {
    "id": "woori_usd_bidv",
    "label": "Woori Bank chuyển USD → BIDV đổi",
-   "receive": 19247847,
+   "receive": 19239276,
    "total_krw": 1002500,
-   "effective": 19.199847381546135,
-   "loss_vnd": 163196,
+   "effective": 19.19129775561097,
+   "loss_vnd": 171767,
    "benchmark": false,
-   "detail": "1.346,8₩/USD → 742.50 USD × BIDV 25.923 · phí 2.500₩ (giả định)"
-  },
-  {
-   "id": "shinhan_usd_bidv",
-   "label": "Shinhan Hàn Quốc chuyển USD → BIDV đổi",
-   "receive": 19252135,
-   "total_krw": 1005000,
-   "effective": 19.156353233830846,
-   "loss_vnd": 207315,
-   "benchmark": false,
-   "detail": "1.346,5₩/USD → 742.67 USD × BIDV 25.923 · phí 5.000₩ (giả định)"
+   "detail": "1.347,4₩/USD → 742.17 USD × BIDV 25.923 · phí 2.500₩ (giả định)"
   },
   {
    "id": "woori_vnd",
@@ -265,6 +255,16 @@
    "loss_vnd": 217185,
    "benchmark": false,
    "detail": "Woori Bank bán VND 5,21₩/100đ · phí 2.500₩ (giả định) · 1–3 ngày"
+  },
+  {
+   "id": "shinhan_usd_bidv",
+   "label": "Shinhan Hàn Quốc chuyển USD → BIDV đổi",
+   "receive": 19240704,
+   "total_krw": 1005000,
+   "effective": 19.144979104477613,
+   "loss_vnd": 218746,
+   "benchmark": false,
+   "detail": "1.347,3₩/USD → 742.23 USD × BIDV 25.923 · phí 5.000₩ (giả định)"
   },
   {
    "id": "wise",

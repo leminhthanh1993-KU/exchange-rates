@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T09:54:56.304Z",
+ "generated_at": "2026-12-22T10:14:56.340Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -140,13 +140,13 @@
    "reference": true,
    "krw_vnd": {
     "buy": null,
-    "sell": 20.13
+    "sell": 20.15
    },
    "usd_vnd": {
     "buy": null,
     "sell": 26285
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 22/12/2026 16:07 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 22/12/2026 17:08 (giờ VN)",
    "old": false,
    "current": true
   },

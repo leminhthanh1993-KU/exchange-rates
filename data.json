@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T07:40:31.238Z",
+ "generated_at": "2026-12-24T08:00:31.275Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -44,10 +44,10 @@
     "sell": 19.68503937007874
    },
    "usd_vnd": {
-    "buy": 25465.384615384613,
-    "sell": 26570.866141732284
+    "buy": 25459.615384615387,
+    "sell": 26564.96062992126
    },
-   "stamp": "Giá ngày 24/12/2026 16:12 (giờ HQ)",
+   "stamp": "Giá ngày 24/12/2026 16:42 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -75,14 +75,14 @@
    "name": "Wise",
    "reference": true,
    "krw_vnd": {
-    "buy": 19.4221,
-    "sell": 19.4221
+    "buy": 19.4301,
+    "sell": 19.4301
    },
    "usd_vnd": {
     "buy": 25962.5,
     "sell": 25962.5
    },
-   "stamp": "Giá ngày 24/12/2026 16:12 (giờ HQ)",
+   "stamp": "Giá ngày 24/12/2026 16:43 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -203,14 +203,14 @@
    "name": "Woori Bank",
    "reference": false,
    "krw_vnd": {
-    "buy": 19.342359767891683,
-    "sell": 19.72386587771203
+    "buy": 19.23076923076923,
+    "sell": 19.607843137254903
    },
    "usd_vnd": {
-    "buy": 25607.3500967118,
-    "sell": 26621.301775147927
+    "buy": 25440.384615384617,
+    "sell": 26445.09803921569
    },
-   "stamp": "Giá ngày 24/12/2026 16:09 (giờ HQ)",
+   "stamp": "Giá ngày 24/12/2026 16:36 (giờ HQ)",
    "old": false,
    "current": true
   }
@@ -229,12 +229,12 @@
   {
    "id": "woori_vnd",
    "label": "Woori Bank chuyển VND → TK VN",
-   "receive": 19342360,
+   "receive": 19230769,
    "total_krw": 1002500,
-   "effective": 19.2941246882793,
-   "loss_vnd": 38460,
+   "effective": 19.182811970074813,
+   "loss_vnd": 150051,
    "benchmark": false,
-   "detail": "Woori Bank bán VND 5,17₩/100đ · phí 2.500₩ (giả định) · 1–3 ngày"
+   "detail": "Woori Bank bán VND 5,2₩/100đ · phí 2.500₩ (giả định) · 1–3 ngày"
   },
   {
    "id": "shinhan_vnd",
@@ -249,29 +249,29 @@
   {
    "id": "woori_usd_bidv",
    "label": "Woori Bank chuyển USD → BIDV đổi",
-   "receive": 19101282,
+   "receive": 19115445,
    "total_krw": 1002500,
-   "effective": 19.053647880299252,
-   "loss_vnd": 279538,
+   "effective": 19.067775561097257,
+   "loss_vnd": 265375,
    "benchmark": false,
-   "detail": "1.349,7₩/USD → 740.91 USD × BIDV 25.781 · phí 2.500₩ (giả định)"
+   "detail": "1.348,7₩/USD → 741.45 USD × BIDV 25.781 · phí 2.500₩ (giả định)"
   },
   {
    "id": "shinhan_usd_bidv",
    "label": "Shinhan Hàn Quốc chuyển USD → BIDV đổi",
-   "receive": 19099867,
+   "receive": 19104113,
    "total_krw": 1005000,
-   "effective": 19.004842786069652,
-   "loss_vnd": 329284,
+   "effective": 19.009067661691542,
+   "loss_vnd": 325038,
    "benchmark": false,
-   "detail": "1.349,8₩/USD → 740.85 USD × BIDV 25.781 · phí 5.000₩ (giả định)"
+   "detail": "1.349,5₩/USD → 741.02 USD × BIDV 25.781 · phí 5.000₩ (giả định)"
   },
   {
    "id": "wise",
    "label": "Tỷ giá thị trường (Wise, chỉ tham chiếu)",
-   "receive": 19422100,
+   "receive": 19430100,
    "total_krw": 1000000,
-   "effective": 19.4221,
+   "effective": 19.4301,
    "benchmark": true,
    "detail": "Không phải giá chuyển thực tế, chưa gồm phí"
   }

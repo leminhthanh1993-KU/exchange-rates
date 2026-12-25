@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T06:25:59.292Z",
+ "generated_at": "2026-12-25T06:45:59.330Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -75,14 +75,14 @@
    "name": "Wise",
    "reference": true,
    "krw_vnd": {
-    "buy": 19.393,
-    "sell": 19.393
+    "buy": 19.3748,
+    "sell": 19.3748
    },
    "usd_vnd": {
     "buy": 25892.5,
     "sell": 25892.5
    },
-   "stamp": "Giá ngày 25/12/2026 15:00 (giờ HQ)",
+   "stamp": "Giá ngày 25/12/2026 15:31 (giờ HQ)",
    "old": false,
    "current": true
   },
@@ -98,7 +98,7 @@
     "buy": null,
     "sell": 26150
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 25/12/2026 12:25 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 25/12/2026 13:26 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -187,14 +187,14 @@
    "name": "VietinBank",
    "reference": false,
    "krw_vnd": {
-    "buy": 18.42,
-    "sell": 21.02
+    "buy": 18.38,
+    "sell": 20.98
    },
    "usd_vnd": {
     "buy": 25703,
     "sell": 26083
    },
-   "stamp": "Nguồn không ghi ngày giờ · lấy 25/12/2026 12:25 (giờ VN)",
+   "stamp": "Nguồn không ghi ngày giờ · lấy 25/12/2026 13:26 (giờ VN)",
    "old": false,
    "current": true
   },
@@ -269,9 +269,9 @@
   {
    "id": "wise",
    "label": "Tỷ giá thị trường (Wise, chỉ tham chiếu)",
-   "receive": 19393000,
+   "receive": 19374800,
    "total_krw": 1000000,
-   "effective": 19.393,
+   "effective": 19.3748,
    "benchmark": true,
    "detail": "Không phải giá chuyển thực tế, chưa gồm phí"
   }

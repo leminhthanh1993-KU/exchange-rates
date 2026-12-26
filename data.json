@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T15:23:01.989Z",
+ "generated_at": "2026-12-26T15:43:02.026Z",
  "note": "Bảng tỷ giá công khai từ các ngân hàng; giá tham khảo, chưa gồm phí trừ khi ghi rõ.",
  "cards": [
   {
@@ -82,9 +82,9 @@
     "buy": 25892.5,
     "sell": 25892.5
    },
-   "stamp": "Giá ngày 26/12/2026 23:25 (giờ HQ)",
-   "old": true,
-   "current": false
+   "stamp": "Giá ngày 27/12/2026 00:26 (giờ HQ)",
+   "old": false,
+   "current": true
   },
   {
    "id": "acb",
